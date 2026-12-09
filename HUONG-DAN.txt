@@ -1,0 +1,11 @@
+SO DO BAN MY WAY - BAN DOC LAP
+
+1. Dua thu muc nay len mot noi luu tru web mien phi (can co https):
+   - GitHub Pages: tao repository, tai tat ca file len (index.html phai nam o ngoai cung), vao Settings > Pages > chon nhanh main.
+   - Hoac Netlify Drop (app.netlify.com/drop): keo ca thu muc da giai nen vao trang.
+2. Tren iPhone, mo link nhan duoc bang Safari.
+3. Bam nut Chia se > Them vao Man hinh chinh > Them.
+4. Mo app tu bieu tuong moi o Man hinh chinh va dat ban ngay trong app do.
+   (So ban dat trong Safari khong tu chuyen sang app tren Man hinh chinh.)
+
+Du lieu chi luu tren dien thoai. Bam nut "Sao luu" o goc tren de chep du lieu ra Ghi chu.
